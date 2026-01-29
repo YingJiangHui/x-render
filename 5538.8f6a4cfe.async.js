@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkroot=self.webpackChunkroot||[]).push([[5538],{5538:function(i,t,e){e.r(t),t.default={type:"object",column:3,displayType:"row",properties:{input1:{title:"Field A",type:"string"},input2:{title:"Field B",type:"string"},input3:{title:"Field C",type:"string"},input4:{title:"Field D",type:"string"}}}}}]);

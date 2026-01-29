@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkroot=self.webpackChunkroot||[]).push([[6182],{96182:function(a,o,u){u.r(o),u.d(o,{delay:function(){return r},fakeApi:function(){return t}});var r=function(n){return new Promise(function(e){return setTimeout(e,n)})},t=function(n,e){return console.group("request:",n),console.log("params:",e),console.groupEnd(),r(500)}}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkroot=self.webpackChunkroot||[]).push([[3965],{23965:function(l,e,t){t.r(e),e.default={type:"object",properties:{input:{title:"\u8F93\u5165\u6846",type:"string",widget:"input"},select:{title:"\u4E0B\u62C9\u6846",type:"string",widget:"select",props:{options:[{label:"\u65E9",value:"a"},{label:"\u4E2D",value:"b"},{label:"\u665A",value:"c"}]}}}}}}]);

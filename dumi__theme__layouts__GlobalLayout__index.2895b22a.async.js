@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkroot=self.webpackChunkroot||[]).push([[5113],{96318:function(l,o,t){t.r(o);var a=t(21532),r=t(67294),n=t(58928),u=t(85893),E=function(){var _=(0,n.pC)();return(0,u.jsx)(a.ZP,{children:_})};o.default=E}}]);
